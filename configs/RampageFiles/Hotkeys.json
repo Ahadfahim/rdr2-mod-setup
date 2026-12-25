@@ -1,0 +1,11 @@
+{
+    "Hotkeys": {
+        "Cursor Key": 113,
+        "Cursor Key Info": "F2",
+        "Cursor Key Toggle": false,
+        "Teleport Key": 114,
+        "Teleport Key Info": "F3",
+        "Teleport Key Toggle": true,
+        "Creator Key Toggle": true
+    }
+}

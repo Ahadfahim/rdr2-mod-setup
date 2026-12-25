@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModsManager>
+  <Mods>
+    <Mod folder="Animation Fixes/Maize_Sack_Fix">
+      <Name>Maize Sack Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Model Fixes/Arthur's Eyebrows Fix">
+      <Name>Arthur's Eyebrows Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Model Fixes/Micah's Coat Fix">
+      <Name>Micah's Coat Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Model Fixes/Micah's Hair Fix">
+      <Name>Micah's Hair Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled AIO MegaPack Part1">
+      <Name>Upscaled All-In-One MegaPack Part1</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled HUD">
+      <Name>Upscaled HUD</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Player Textures">
+      <Name>Upscaled Player Textures</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Statues">
+      <Name>Upscaled Statues</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Vegetation">
+      <Name>Upscaled Vegetation</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Weather">
+      <Name>Upscaled Weather</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled Doors">
+      <Name>Upscaled Doors</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled Eyes">
+      <Name>Upscaled Eyes</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled Generic Swatches">
+      <Name>Upscaled Generic Swatches</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled Pocket Watches">
+      <Name>Upscaled Pocket Watches</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures/Upscaled Shadows">
+      <Name>Upscaled Shadows</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan/Gameplay/Penetration">
+      <Name>Penetration</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan/Textures/ColoredLoading">
+      <Name>ColoredLoading</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan/Textures/Weapons/Main">
+      <Name>Weapon Texture Upscale</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan/UI/Durations">
+      <Name>SnappyUI</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan/VFX/GunFX">
+      <Name>GunFX</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Online Content Unlocker">
+      <Name>Online Content Unlocker</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Roleplayer's Dream">
+      <Name>Roleplayer's Dream</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="RDR2 Spawns Fix 3.1">
+      <Name>RDR2 Spawns Fix 3.1</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="crime_law">
+      <Name>Crime and Law Rebalance</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Toast's Restored Ped Pack">
+      <Name>Toast's Ped Pack</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled Eyes">
+      <Name>Upscaled Eyes</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled Generic Swatches">
+      <Name>Upscaled Generic Swatches</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Terrain Textures Overhaul">
+      <Name>Terrain Textures Overhaul</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Terrain Textures Overhaul - South">
+      <Name>Terrain Textures Overhaul - South</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="-Xtreme Grass-">
+      <Name>Grass</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Dense Tall Trees">
+      <Name>Dense Tall Trees</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Big Valley Reforestation">
+      <Name>Big Valley Reforestation</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Dense Forests - Grizzlies West">
+      <Name>Dense Forests - Grizzlies West</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="lodscale 1.25-1.5">
+      <Name>Geometry level of detail slider</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Speed Limit Remover">
+      <Name>Speed Limit Remover</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="No Kill Cam Filter">
+      <Name>No Kill Cam Filter</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Remove Screen Effects 1.4">
+      <Name>Remove Screen Effects</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Colorful_Weapon_Icons">
+      <Name>ColorfulWeaponIcons</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Model Fixes\Micah's Hair Fix">
+      <Name>Micah's Hair Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Model Fixes\Micah's Coat Fix">
+      <Name>Micah's Coat Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Model Fixes\Arthur's Eyebrows Fix">
+      <Name>Arthur's Eyebrows Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Gun_Metal_Rework">
+      <Name>Gun_Metal_Rework</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="R.W.A.O">
+      <Name>R.W.A.O.</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Holstering animation 1.2.2">
+      <Name>Holstering animation</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Ambient Abandoned Wagons">
+      <Name>Ambient Abandoned Wagons</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan\Gameplay\Penetration">
+      <Name>Penetration</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan\Textures\ColoredLoading">
+      <Name>ColoredLoading</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan\UI\Durations">
+      <Name>SnappyUI</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan\VFX\GunFX">
+      <Name>GunFX</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Fur Fix - Animals">
+      <Name>Fur Fix Animals</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Period Accurate Currency">
+      <Name>Period Accurate Currency</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Simple Bronze Lanterns">
+      <Name>Simple Bronze Lanterns</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Improved Wildlife">
+      <Name>Improved Wildlife</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Shove NPCs">
+      <Name>ShoveNPCs</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WhyEm's Particles">
+      <Name>WhyEm's Particles</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Animation Fixes\Maize_Sack_Fix">
+      <Name>Maize Sack Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Dark Minimap">
+      <Name>Dark MiniMap</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="LegalAndMainMenuSkip">
+      <Name>Legal and Main Menu Skip</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Persistent Dirt">
+      <Name>Persistent Dirt</Name>
+      <Enabled>false</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Seasons">
+      <Name>Dynamic Seasons</Name>
+      <Enabled>false</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="PDO v2.0 Extended Features">
+      <Name>PDO v2.0 Extended Features</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="A.E.M">
+      <Name>A.E.M</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="CharactersOverhaul">
+      <Name>Character Textures Overhaul</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WhyEm's Rain">
+      <Name>WhyEm's Rain</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="HD Texture Unlocker ~ 4k User">
+      <Name>HD Texture Unlocker</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Visual_Redemption">
+      <Name>Visual Redemption</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Equine Improvements">
+      <Name>Equine Improvements</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="PS Buttons Dualsense">
+      <Name>PS Buttons Dualsense</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="ImprovementsInBlood">
+      <Name>ImprovementsInBlood</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled Doors">
+      <Name>Upscaled Doors</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled Shadows">
+      <Name>Upscaled Shadows</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled Pocket Watches">
+      <Name>Upscaled Pocket Watches</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled AIO MegaPack Part1">
+      <Name>Upscaled AIO MegaPack Part1</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled HUD">
+      <Name>Upscaled HUD</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Statues">
+      <Name>Upscaled Statues</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Vegetation">
+      <Name>Upscaled Vegetation</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Weather">
+      <Name>Upscaled Weather</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Player Textures">
+      <Name>Upscaled Player Textures</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="WickedHorseMan\Textures\Weapons\Main">
+      <Name>Main</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Dominator`s RDRII Full Game Overhaul DX12 compatible">
+      <Name>Dominator's RDRII Full Game Overhaul DX12 compatible</Name>
+      <Enabled>false</Enabled>
+      <Overwrite>true</Overwrite>
+      <DisabledGroups />
+    </Mod>
+  </Mods>
+  <LoadOrder>
+    <Mod>Animation Fixes/Maize_Sack_Fix</Mod>
+    <Mod>Model Fixes/Arthur's Eyebrows Fix</Mod>
+    <Mod>Model Fixes/Micah's Coat Fix</Mod>
+    <Mod>Model Fixes/Micah's Hair Fix</Mod>
+    <Mod>Upscaled Textures/Upscaled AIO MegaPack Part1</Mod>
+    <Mod>Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled HUD</Mod>
+    <Mod>Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Player Textures</Mod>
+    <Mod>Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Statues</Mod>
+    <Mod>Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Vegetation</Mod>
+    <Mod>Upscaled Textures/Upscaled AIO MegaPack Part2 Individual Mods/Upscaled Weather</Mod>
+    <Mod>Upscaled Textures/Upscaled Doors</Mod>
+    <Mod>Upscaled Textures/Upscaled Eyes</Mod>
+    <Mod>Upscaled Textures/Upscaled Generic Swatches</Mod>
+    <Mod>Upscaled Textures/Upscaled Pocket Watches</Mod>
+    <Mod>Upscaled Textures/Upscaled Shadows</Mod>
+    <Mod>WickedHorseMan/Gameplay/Penetration</Mod>
+    <Mod>WickedHorseMan/Textures/ColoredLoading</Mod>
+    <Mod>WickedHorseMan/Textures/Weapons/Main</Mod>
+    <Mod>WickedHorseMan/UI/Durations</Mod>
+    <Mod>WickedHorseMan/VFX/GunFX</Mod>
+    <Mod>Online Content Unlocker</Mod>
+    <Mod>Roleplayer's Dream</Mod>
+    <Mod>RDR2 Spawns Fix 3.1</Mod>
+    <Mod>crime_law</Mod>
+    <Mod>Toast's Restored Ped Pack</Mod>
+    <Mod>Upscaled Textures\Upscaled Eyes</Mod>
+    <Mod>Upscaled Textures\Upscaled Generic Swatches</Mod>
+    <Mod>Upscaled Textures\Upscaled Doors</Mod>
+    <Mod>Upscaled Textures\Upscaled Shadows</Mod>
+    <Mod>Upscaled Textures\Upscaled Pocket Watches</Mod>
+    <Mod>Upscaled Textures\Upscaled AIO MegaPack Part1</Mod>
+    <Mod>Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled HUD</Mod>
+    <Mod>Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Statues</Mod>
+    <Mod>Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Vegetation</Mod>
+    <Mod>Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Weather</Mod>
+    <Mod>Upscaled Textures\Upscaled AIO MegaPack Part2 Individual Mods\Upscaled Player Textures</Mod>
+    <Mod>Terrain Textures Overhaul</Mod>
+    <Mod>Terrain Textures Overhaul - South</Mod>
+    <Mod>-Xtreme Grass-</Mod>
+    <Mod>Dense Tall Trees</Mod>
+    <Mod>Big Valley Reforestation</Mod>
+    <Mod>Dense Forests - Grizzlies West</Mod>
+    <Mod>lodscale 1.25-1.5</Mod>
+    <Mod>Speed Limit Remover</Mod>
+    <Mod>No Kill Cam Filter</Mod>
+    <Mod>Remove Screen Effects 1.4</Mod>
+    <Mod>Colorful_Weapon_Icons</Mod>
+    <Mod>Model Fixes\Micah's Hair Fix</Mod>
+    <Mod>Model Fixes\Micah's Coat Fix</Mod>
+    <Mod>Model Fixes\Arthur's Eyebrows Fix</Mod>
+    <Mod>Gun_Metal_Rework</Mod>
+    <Mod>WickedHorseMan\Textures\Weapons\Main</Mod>
+    <Mod>R.W.A.O</Mod>
+    <Mod>Holstering animation 1.2.2</Mod>
+    <Mod>Ambient Abandoned Wagons</Mod>
+    <Mod>WickedHorseMan\Gameplay\Penetration</Mod>
+    <Mod>WickedHorseMan\Textures\ColoredLoading</Mod>
+    <Mod>WickedHorseMan\UI\Durations</Mod>
+    <Mod>WickedHorseMan\VFX\GunFX</Mod>
+    <Mod>Fur Fix - Animals</Mod>
+    <Mod>Period Accurate Currency</Mod>
+    <Mod>Simple Bronze Lanterns</Mod>
+    <Mod>Improved Wildlife</Mod>
+    <Mod>Shove NPCs</Mod>
+    <Mod>WhyEm's Particles</Mod>
+    <Mod>Animation Fixes\Maize_Sack_Fix</Mod>
+    <Mod>Dark Minimap</Mod>
+    <Mod>LegalAndMainMenuSkip</Mod>
+    <Mod>Persistent Dirt</Mod>
+    <Mod>Seasons</Mod>
+    <Mod>PDO v2.0 Extended Features</Mod>
+    <Mod>A.E.M</Mod>
+    <Mod>CharactersOverhaul</Mod>
+    <Mod>HD Texture Unlocker ~ 4k User</Mod>
+    <Mod>Visual_Redemption</Mod>
+    <Mod>WhyEm's Rain</Mod>
+    <Mod>Equine Improvements</Mod>
+    <Mod>PS Buttons Dualsense</Mod>
+    <Mod>ImprovementsInBlood</Mod>
+    <Mod>Dominator`s RDRII Full Game Overhaul DX12 compatible</Mod>
+  </LoadOrder>
+</ModsManager>
